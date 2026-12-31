@@ -5,7 +5,7 @@ def validate_sensor_data(input_file):
 
     required_columns = [
         "timestamp",
-        "sensor_id",
+        "sensor_id", 
         "energy_consumption"
     ]
 
