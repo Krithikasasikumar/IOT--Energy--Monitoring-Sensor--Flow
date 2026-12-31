@@ -1,0 +1,11 @@
+IoT Energy Monitoring - Validation Results
+
+Project: IoT Energy Monitoring Sensor Flow
+
+Validation Summary:
+- Sensor data validation script created.
+- Required column validation implemented.
+- Energy consumption numeric validation implemented.
+- Invalid records are identified.
+
+Status: Validation script committed successfully.
